@@ -1,0 +1,61 @@
+body {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+  color: #333;
+}
+
+.app {
+  background: #fff;
+  padding: 20px;
+  width: 320px;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 2px;
+  background: #981235;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  background: #f1f1f1;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.actions button {
+  margin-left: 5px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
